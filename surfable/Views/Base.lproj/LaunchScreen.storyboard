@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="15400" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="7zu-bj-1e7">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15404"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="J9J-JN-OFj">
+            <objects>
+                <viewController id="7zu-bj-1e7" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Yag-UB-bpe">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Splash Screen" translatesAutoresizingMaskIntoConstraints="NO" id="T0l-Xy-tGT">
+                                <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                            </imageView>
+                        </subviews>
+                        <constraints>
+                            <constraint firstItem="T0l-Xy-tGT" firstAttribute="top" secondItem="Yag-UB-bpe" secondAttribute="top" id="DfL-bv-CdF"/>
+                            <constraint firstItem="T0l-Xy-tGT" firstAttribute="leading" secondItem="0ta-UX-j9w" secondAttribute="leading" id="LZa-pv-I5q"/>
+                            <constraint firstItem="0ta-UX-j9w" firstAttribute="trailing" secondItem="T0l-Xy-tGT" secondAttribute="trailing" id="Sry-YW-bxX"/>
+                            <constraint firstAttribute="bottom" secondItem="T0l-Xy-tGT" secondAttribute="bottom" id="khJ-90-XV3"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="0ta-UX-j9w"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="ioY-vT-j62"/>
+                    <nil key="simulatedTopBarMetrics"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="wjb-2K-5Em" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="457" y="471"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="Splash Screen" width="375" height="667"/>
+    </resources>
+</document>

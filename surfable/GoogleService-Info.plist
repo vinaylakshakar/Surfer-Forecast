@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>174051021227-gg9fb604bj79ncfqqeje9dmhbv0ktc2m.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.174051021227-gg9fb604bj79ncfqqeje9dmhbv0ktc2m</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDPrLC8fbHTMJiz8LzgSaMMWdFqepOFolU</string>
+	<key>GCM_SENDER_ID</key>
+	<string>174051021227</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.silstone.surferforecast</string>
+	<key>PROJECT_ID</key>
+	<string>surfer-forecast-web</string>
+	<key>STORAGE_BUCKET</key>
+	<string>surfer-forecast-web.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:174051021227:ios:b6b0c9e478d1bb909902ee</string>
+	<key>DATABASE_URL</key>
+	<string>https://surfer-forecast-web.firebaseio.com</string>
+</dict>
+</plist>
